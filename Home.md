@@ -1,1 +1,1 @@
-Welcome to the Lambda-Code wiki!
+Welcome to the Swirl wiki!
